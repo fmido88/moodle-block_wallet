@@ -30,3 +30,4 @@ $string['purchasedescription'] = 'Payment to topup wallet';
 $string['sendpaymentbutton'] = 'Pay';
 $string['paymentrequired'] = 'You are about to pay this amount for toping up your wallet';
 $string['wallet:debitcredit'] = 'debit or credit user\'s wallet balance';
+$string['privacy:metadata'] = 'The Wallet Balance block does not store any personal data. Balances and transactions are stored by the enrol_wallet plugin.';
