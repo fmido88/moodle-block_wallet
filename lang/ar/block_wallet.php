@@ -24,12 +24,12 @@
 
 defined('MOODLE_INTERNAL') || die();
 
+$string['paymentrequired'] = 'أنت على وشك دفع هذا المبلغ لشحن محفظتك';
 $string['pluginname'] = 'رصيد المحفظة';
-$string['wallet:addinstance'] = 'إضافة بلوك رصيد المحفظة';
-$string['wallet:view'] = 'عرض بلوك رصيد المحفظة';
-$string['wallet:myaddinstance'] = 'يمكن للمستخدم إضافة بلوك رصيد المحفظة لنفسه';
+$string['privacy:metadata'] = 'بلوك رصيد المحفظة لا يخزن أي بيانات شخصية. الأرصدة والمعاملات تخزنها إضافة enrol_wallet.';
 $string['purchasedescription'] = 'دفع لشحن المحفظة';
 $string['sendpaymentbutton'] = 'ادفع';
-$string['paymentrequired'] = 'أنت على وشك دفع هذا المبلغ لشحن محفظتك';
+$string['wallet:addinstance'] = 'إضافة بلوك رصيد المحفظة';
 $string['wallet:debitcredit'] = 'خصم أو إضافة رصيد إلى محفظة المستخدم';
-$string['privacy:metadata'] = 'بلوك رصيد المحفظة لا يخزن أي بيانات شخصية. الأرصدة والمعاملات تخزنها إضافة enrol_wallet.';
+$string['wallet:myaddinstance'] = 'يمكن للمستخدم إضافة بلوك رصيد المحفظة لنفسه';
+$string['wallet:view'] = 'عرض بلوك رصيد المحفظة';

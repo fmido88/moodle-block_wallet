@@ -13,6 +13,7 @@
 //
 // You should have received a copy of the GNU General Public License
 // along with Moodle.  If not, see <http://www.gnu.org/licenses/>.
+
 /**
  * block wallet plugin.
  *
@@ -20,9 +21,11 @@
  * @copyright  2023 Mohammad Farouk <phun.for.physics@gmail.com>
  * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
+
 use enrol_wallet\output\static_renderer;
 use enrol_wallet\output\topup_options;
 use enrol_wallet\output\wallet_balance;
+
 /**
  * block wallet plugin.
  *
@@ -31,7 +34,6 @@ use enrol_wallet\output\wallet_balance;
  * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
 class block_wallet extends block_base {
-
     /**
      * Block Wallet init.
      * @return void
@@ -70,15 +72,12 @@ class block_wallet extends block_base {
         $data = array_merge($data, (array)$balance->export_for_template($OUTPUT));
         // If the user can credit others, display the charging form.
         if ($cancredit) {
-
             $data['chargerform'] = static_renderer::charger_form();
             $data['couponsurls'] = static_renderer::coupons_urls(true);
-
         } else {
             $topup = new topup_options();
 
             $data['topupoptions'] = $topup->export_for_template($OUTPUT);
-
         }
 
         $this->content = new stdClass();
@@ -128,5 +127,4 @@ class block_wallet extends block_base {
     public function hide_header() {
         return false;
     }
-
 }
