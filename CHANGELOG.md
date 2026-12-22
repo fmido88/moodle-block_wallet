@@ -4,7 +4,8 @@
 - Requires Moodle 5.0 or later and enrol_wallet 6.3.0 or later.
 - Add a privacy provider: the block stores no personal data.
 - Add an Arabic language file.
-- Add PHPUnit and Behat tests.
+- The title of each block can be changed in its configuration form.
+- Add PHPUnit and Behat tests, and run them on Moodle 5.0, 5.1, 5.2, 5.3 and main in Moodle Plugin CI.
 - Add a workflow that submits new GitHub releases to Moodle Marketplace.
 - Code style fixes, and language strings sorted.
 - Update the README and add this changelog.

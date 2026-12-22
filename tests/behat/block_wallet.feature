@@ -42,6 +42,21 @@ Feature: Wallet Balance block
     And I should see "View wallet coupons" in the "Wallet Balance" "block"
     And I should not see "Using Coupons" in the "Wallet Balance" "block"
 
+  Scenario: A teacher changes the title of the block
+    Given the following "users" exist:
+      | username | firstname | lastname | email                |
+      | teacher1 | Tom       | Teacher  | teacher1@example.com |
+    And the following "course enrolments" exist:
+      | user     | course | role           |
+      | teacher1 | C1     | editingteacher |
+    And I am on the "C1" "Course" page logged in as "teacher1"
+    And I turn editing mode on
+    When I configure the "Wallet Balance" block
+    And I set the field "Block title" to "My money"
+    And I press "Save changes"
+    Then "My money" "block" should exist
+    And "Wallet Balance" "block" should not exist
+
   Scenario: A student tops up the wallet with a coupon from the block
     Given the following "enrol_wallet > coupons" exist:
       | code    | type  | value |

@@ -53,7 +53,8 @@ to complete the installation from the command line.
 
 ## Settings ##
 
-The block has no settings of its own. What it displays depends on these settings of enrol_wallet:
+Each block has its own title setting (_Configure Wallet Balance block_ in editing mode). Leave it empty for the default title.
+The block has no site settings. What it displays depends on these settings of enrol_wallet:
 
 | enrol_wallet setting | Effect on the block |
 |---|---|

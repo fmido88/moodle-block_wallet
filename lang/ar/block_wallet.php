@@ -24,6 +24,8 @@
 
 defined('MOODLE_INTERNAL') || die();
 
+$string['configtitle'] = 'عنوان البلوك';
+$string['configtitle_help'] = 'اتركه فارغًا لاستخدام العنوان الافتراضي.';
 $string['paymentrequired'] = 'أنت على وشك دفع هذا المبلغ لشحن محفظتك';
 $string['pluginname'] = 'رصيد المحفظة';
 $string['privacy:metadata'] = 'بلوك رصيد المحفظة لا يخزن أي بيانات شخصية. الأرصدة والمعاملات تخزنها إضافة enrol_wallet.';

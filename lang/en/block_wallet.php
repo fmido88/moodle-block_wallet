@@ -22,6 +22,8 @@
  * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
 
+$string['configtitle'] = 'Block title';
+$string['configtitle_help'] = 'Leave it empty to use the default title.';
 $string['paymentrequired'] = 'You are about to pay this amount for toping up your wallet';
 $string['pluginname'] = 'Wallet Balance';
 $string['privacy:metadata'] = 'The Wallet Balance block does not store any personal data. Balances and transactions are stored by the enrol_wallet plugin.';
