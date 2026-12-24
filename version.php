@@ -31,5 +31,5 @@ $plugin->requires     = 2025041400; // Moodle 5.0.
 $plugin->supported    = [500, 503];
 $plugin->maturity     = MATURITY_STABLE;
 $plugin->dependencies = [
-    'enrol_wallet' => 2026122304,
+    'enrol_wallet' => 2026122305,
 ];
