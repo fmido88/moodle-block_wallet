@@ -1,5 +1,9 @@
 # Wallet Balance block for Moodle #
 
+## V 6.1.0 ##
+- The block is displayed in the Moodle app, with the balance and a link to the wallet page of the app.
+- Requires enrol_wallet 6.4.0 or later.
+
 ## V 6.0.2 ##
 - Requires Moodle 5.0 or later and enrol_wallet 6.3.0 or later.
 - Add a privacy provider: the block stores no personal data.
